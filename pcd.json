@@ -39,7 +39,7 @@
     "dumpstarr": {
       "repo": "https://github.com/Dumpstarr/Database",
       "branch": "stable",
-      "sha": "261ca36c",
+      "sha": "d9257e7c",
       "namespace": " [EN]"
     },
     "namespaced_custom_formats": 321,
